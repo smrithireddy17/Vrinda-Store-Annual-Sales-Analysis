@@ -32,6 +32,24 @@ The project was completed as a learning exercise by following a tutorial by Rish
 - Building interactive dashboards
 - Presenting business data visually
 
+## Sample Insights
+
+1. **Gender-wise Purchasing Behaviour:** Women are more likely to purchase compared to men, contributing approximately 65% of total purchases.
+
+2. **Top-performing States:** Maharashtra, Karnataka and Uttar Pradesh are the top three contributing states, accounting for approximately 35%.
+
+3. **Age-group Analysis:** Adults aged 30–49 years form the largest contributing customer segment, accounting for approximately 50%.
+
+4. **Sales Channel Performance:** Amazon, Flipkart and Myntra are the leading sales channels, collectively contributing approximately 80%.
+
+## Business Recommendations
+
+Based on the analysis, the suggested business strategy is to target women customers aged 30–49 years residing in Maharashtra, Karnataka and Uttar Pradesh through advertisements, promotional offers and coupons on Amazon, Flipkart and Myntra.
+
+## Conclusion
+
+This project demonstrates how Microsoft Excel can be used to analyze retail sales data, identify customer purchasing patterns and derive actionable business insights through an interactive dashboard.
+
 ## Credits
 Tutorial followed: Rishabh Mishra
 
