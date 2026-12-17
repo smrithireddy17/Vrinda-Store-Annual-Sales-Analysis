@@ -1,4 +1,4 @@
-# Vrindavan Store Annual Sales Analysis | Excel Dashboard
+# Vrinda Store Annual Sales Analysis | Excel Dashboard
 
 ## Project Overview
 This project focuses on analyzing the annual sales performance of Vrindavan Store using Microsoft Excel. An interactive dashboard was developed to explore sales trends, customer demographics, and order patterns.
