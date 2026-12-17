@@ -23,7 +23,7 @@ The project was completed as a learning exercise by following a tutorial by Rish
 - Customer age-group analysis
 
 ## Dashboard Preview
-Add your dashboard screenshot here.
+<img width="1415" height="586" alt="Dashboard_Screenshot" src="https://github.com/user-attachments/assets/0ff3f00f-0f23-4a7d-8857-79fb1507ba22" />
 
 ## Key Learnings
 - Working with raw sales data
